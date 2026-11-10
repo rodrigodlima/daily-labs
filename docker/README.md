@@ -120,3 +120,9 @@ trivy image app:1.0
 ```bash
 docker run --read-only --tmpfs /tmp nginx
 ```
+
+## Pin images by digest
+
+```bash
+docker pull nginx@sha256:<digest>
+```
