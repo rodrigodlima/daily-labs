@@ -142,3 +142,13 @@ def client():
 from collections import Counter
 Counter('mississippi').most_common(2)
 ```
+
+## Match statement
+
+```python
+match cmd.split():
+    case ['go', direction]:
+        move(direction)
+    case ['quit']:
+        quit()
+```
