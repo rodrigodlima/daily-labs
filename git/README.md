@@ -120,3 +120,10 @@ git config --global alias.lg 'log --oneline --graph'
 git sparse-checkout init --cone
 git sparse-checkout set services/api
 ```
+
+## Reflog to recover lost commits
+
+```bash
+git reflog
+git checkout -b rescue <sha>
+```
