@@ -132,3 +132,7 @@ resources:
 ```bash
 kubectl cp <ns>/<pod>:/tmp/dump.sql ./dump.sql
 ```
+
+## Liveness vs readiness
+
+Readiness removes the pod from Service endpoints; liveness restarts the container. Never make liveness depend on downstream services.
