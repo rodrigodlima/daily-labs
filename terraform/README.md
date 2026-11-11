@@ -129,3 +129,9 @@ dynamic "ingress" {
 ```bash
 terraform plan -out=tfplan && terraform apply tfplan
 ```
+
+## Unlock stuck state
+
+```bash
+terraform force-unlock <lock-id>
+```
