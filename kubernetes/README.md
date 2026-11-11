@@ -126,3 +126,9 @@ resources:
   limits:
     memory: 256Mi
 ```
+
+## Copy files from a pod
+
+```bash
+kubectl cp <ns>/<pod>:/tmp/dump.sql ./dump.sql
+```
