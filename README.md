@@ -6,12 +6,12 @@ Daily study notes, snippets and small experiments across the tools I use day to 
 | Topic | Notes |
 |---|---|
 | [Linux](linux/README.md) | 19 |
-| [Git](git/README.md) | 19 |
+| [Git](git/README.md) | 20 |
 | [Docker](docker/README.md) | 19 |
-| [Kubernetes](kubernetes/README.md) | 20 |
+| [Kubernetes](kubernetes/README.md) | 22 |
 | [Bash](bash/README.md) | 17 |
 | [AWS](aws/README.md) | 18 |
-| [Terraform](terraform/README.md) | 17 |
+| [Terraform](terraform/README.md) | 18 |
 | [Ansible](ansible/README.md) | 16 |
 | [Python](python/README.md) | 19 |
 | [Java](java/README.md) | 16 |
