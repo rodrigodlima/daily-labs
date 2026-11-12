@@ -116,3 +116,10 @@ CompletableFuture.supplyAsync(this::load)
     .thenApply(this::parse)
     .thenAccept(System.out::println);
 ```
+
+## Sequenced collections
+
+```java
+List<String> l = new ArrayList<>(List.of("a", "b"));
+l.getFirst(); l.getLast(); l.reversed();
+```
