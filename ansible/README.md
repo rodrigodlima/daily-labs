@@ -117,3 +117,10 @@ ansible-playbook site.yml -vvv
 - ansible.builtin.set_fact:
     app_url: "https://{{ inventory_hostname }}"
 ```
+
+## Serial rolling updates
+
+```yaml
+- hosts: web
+  serial: 2
+```
