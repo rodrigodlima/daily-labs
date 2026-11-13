@@ -14,7 +14,7 @@ Daily study notes, snippets and small experiments across the tools I use day to 
 | [Terraform](terraform/README.md) | 18 |
 | [Ansible](ansible/README.md) | 16 |
 | [Python](python/README.md) | 19 |
-| [Java](java/README.md) | 16 |
+| [Java](java/README.md) | 17 |
 | [Rust](rust/README.md) | 17 |
 | [SRE](sre/README.md) | 14 |
 
