@@ -110,3 +110,10 @@ ansible-galaxy collection install -r requirements.yml
 ```bash
 ansible-playbook site.yml -vvv
 ```
+
+## Set facts at runtime
+
+```yaml
+- ansible.builtin.set_fact:
+    app_url: "https://{{ inventory_hostname }}"
+```
