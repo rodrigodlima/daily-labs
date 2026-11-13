@@ -115,3 +115,9 @@ sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapf
 ```bash
 tar -I 'zstd -T0' -cf backup.tar.zst /data
 ```
+
+## Find large files
+
+```bash
+find / -xdev -type f -size +500M -exec ls -lh {} \; 2>/dev/null
+```
