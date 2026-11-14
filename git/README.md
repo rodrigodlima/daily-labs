@@ -127,3 +127,9 @@ git sparse-checkout set services/api
 git reflog
 git checkout -b rescue <sha>
 ```
+
+## See what a merge would bring
+
+```bash
+git log --oneline HEAD..origin/main
+```
