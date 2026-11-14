@@ -152,3 +152,13 @@ match cmd.split():
     case ['quit']:
         quit()
 ```
+
+## Functools cache
+
+```python
+from functools import cache
+
+@cache
+def fib(n):
+    return n if n < 2 else fib(n-1) + fib(n-2)
+```
