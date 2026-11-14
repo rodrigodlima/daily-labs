@@ -136,3 +136,9 @@ kubectl cp <ns>/<pod>:/tmp/dump.sql ./dump.sql
 ## Liveness vs readiness
 
 Readiness removes the pod from Service endpoints; liveness restarts the container. Never make liveness depend on downstream services.
+
+## Get all images running in the cluster
+
+```bash
+kubectl get pods -A -o jsonpath='{..image}' | tr ' ' '\n' | sort -u
+```
