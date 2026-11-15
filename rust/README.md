@@ -122,3 +122,9 @@ fn longest<'a>(a: &'a str, b: &'a str) -> &'a str {
 ```rust
 trait Greet { fn hello(&self) -> String; }
 ```
+
+## Add a dependency
+
+```bash
+cargo add serde --features derive
+```
