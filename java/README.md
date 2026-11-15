@@ -123,3 +123,9 @@ CompletableFuture.supplyAsync(this::load)
 List<String> l = new ArrayList<>(List.of("a", "b"));
 l.getFirst(); l.getLast(); l.reversed();
 ```
+
+## String formatted
+
+```java
+String msg = "user %s has %d items".formatted(name, count);
+```
