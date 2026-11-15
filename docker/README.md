@@ -126,3 +126,9 @@ docker run --read-only --tmpfs /tmp nginx
 ```bash
 docker pull nginx@sha256:<digest>
 ```
+
+## Override entrypoint for debugging
+
+```bash
+docker run --rm -it --entrypoint sh app:1.0
+```
