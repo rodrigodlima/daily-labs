@@ -142,3 +142,17 @@ Readiness removes the pod from Service endpoints; liveness restarts the containe
 ```bash
 kubectl get pods -A -o jsonpath='{..image}' | tr ' ' '\n' | sort -u
 ```
+
+## PodDisruptionBudget
+
+```yaml
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: web
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels:
+      app: web
+```
