@@ -57,3 +57,7 @@ Use exponential backoff with jitter and a retry budget to avoid thundering herds
 ## Change management
 
 Most outages come from changes: progressive rollouts, feature flags and fast rollback reduce blast radius.
+
+## Error budget policy
+
+When the budget is exhausted, freeze risky launches and prioritize reliability work until it recovers.
