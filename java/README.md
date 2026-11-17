@@ -129,3 +129,9 @@ l.getFirst(); l.getLast(); l.reversed();
 ```java
 String msg = "user %s has %d items".formatted(name, count);
 ```
+
+## Gradle build scan of deps
+
+```bash
+./gradlew dependencies --configuration runtimeClasspath
+```
