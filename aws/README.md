@@ -109,3 +109,9 @@ aws secretsmanager get-secret-value --secret-id <id> --query SecretString --outp
 ```bash
 aws ce get-cost-and-usage --time-period Start=2026-06-01,End=2026-07-01 --granularity MONTHLY --metrics UnblendedCost --group-by Type=DIMENSION,Key=SERVICE
 ```
+
+## Wait for an instance
+
+```bash
+aws ec2 wait instance-running --instance-ids i-0123456789abcdef0
+```
