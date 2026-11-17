@@ -121,3 +121,9 @@ tar -I 'zstd -T0' -cf backup.tar.zst /data
 ```bash
 find / -xdev -type f -size +500M -exec ls -lh {} \; 2>/dev/null
 ```
+
+## Monitor network throughput
+
+```bash
+sar -n DEV 1 5
+```
