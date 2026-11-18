@@ -135,3 +135,11 @@ terraform plan -out=tfplan && terraform apply tfplan
 ```bash
 terraform force-unlock <lock-id>
 ```
+
+## Data source lookup
+
+```hcl
+data "aws_vpc" "main" {
+  tags = { Name = "main" }
+}
+```
