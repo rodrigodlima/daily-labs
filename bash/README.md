@@ -119,3 +119,11 @@ done
 ```bash
 diff <(sort a.txt) <(sort b.txt)
 ```
+
+## Exit on unset vars only in a block
+
+```bash
+set -u
+# ...
+set +u
+```
