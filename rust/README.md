@@ -128,3 +128,12 @@ trait Greet { fn hello(&self) -> String; }
 ```bash
 cargo add serde --features derive
 ```
+
+## Anyhow for app errors
+
+```rust
+fn main() -> anyhow::Result<()> {
+    let cfg = std::fs::read_to_string("cfg.toml")?;
+    Ok(())
+}
+```
