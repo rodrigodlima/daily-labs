@@ -115,3 +115,9 @@ aws ce get-cost-and-usage --time-period Start=2026-06-01,End=2026-07-01 --granul
 ```bash
 aws ec2 wait instance-running --instance-ids i-0123456789abcdef0
 ```
+
+## Empty and remove a bucket
+
+```bash
+aws s3 rb s3://<bucket> --force
+```
