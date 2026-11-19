@@ -132,3 +132,9 @@ docker pull nginx@sha256:<digest>
 ```bash
 docker run --rm -it --entrypoint sh app:1.0
 ```
+
+## Labels with OCI annotations
+
+```dockerfile
+LABEL org.opencontainers.image.source="https://github.com/<user>/<repo>"
+```
