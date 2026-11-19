@@ -7,9 +7,9 @@ Daily study notes, snippets and small experiments across the tools I use day to 
 |---|---|
 | [Linux](linux/README.md) | 21 |
 | [Git](git/README.md) | 21 |
-| [Docker](docker/README.md) | 20 |
+| [Docker](docker/README.md) | 21 |
 | [Kubernetes](kubernetes/README.md) | 24 |
-| [Bash](bash/README.md) | 18 |
+| [Bash](bash/README.md) | 19 |
 | [AWS](aws/README.md) | 20 |
 | [Terraform](terraform/README.md) | 19 |
 | [Ansible](ansible/README.md) | 18 |
