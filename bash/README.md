@@ -127,3 +127,9 @@ set -u
 # ...
 set +u
 ```
+
+## Split a string into array
+
+```bash
+IFS=',' read -ra parts <<< "a,b,c"
+```
