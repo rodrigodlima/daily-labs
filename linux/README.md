@@ -127,3 +127,9 @@ find / -xdev -type f -size +500M -exec ls -lh {} \; 2>/dev/null
 ```bash
 sar -n DEV 1 5
 ```
+
+## Show hardware summary
+
+```bash
+lscpu && lsblk && free -h
+```
