@@ -5,13 +5,13 @@ Daily study notes, snippets and small experiments across the tools I use day to 
 
 | Topic | Notes |
 |---|---|
-| [Linux](linux/README.md) | 21 |
+| [Linux](linux/README.md) | 22 |
 | [Git](git/README.md) | 21 |
 | [Docker](docker/README.md) | 21 |
 | [Kubernetes](kubernetes/README.md) | 24 |
 | [Bash](bash/README.md) | 19 |
-| [AWS](aws/README.md) | 20 |
-| [Terraform](terraform/README.md) | 19 |
+| [AWS](aws/README.md) | 21 |
+| [Terraform](terraform/README.md) | 20 |
 | [Ansible](ansible/README.md) | 18 |
 | [Python](python/README.md) | 20 |
 | [Java](java/README.md) | 19 |
