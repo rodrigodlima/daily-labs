@@ -121,3 +121,9 @@ aws ec2 wait instance-running --instance-ids i-0123456789abcdef0
 ```bash
 aws s3 rb s3://<bucket> --force
 ```
+
+## Describe security group rules
+
+```bash
+aws ec2 describe-security-group-rules --filters Name=group-id,Values=sg-0123
+```
