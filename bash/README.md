@@ -133,3 +133,10 @@ set +u
 ```bash
 IFS=',' read -ra parts <<< "a,b,c"
 ```
+
+## Colored output
+
+```bash
+red=$'\e[31m'; reset=$'\e[0m'
+echo "${red}error${reset}"
+```
