@@ -133,3 +133,9 @@ sar -n DEV 1 5
 ```bash
 lscpu && lsblk && free -h
 ```
+
+## Change file timestamps
+
+```bash
+touch -d '2026-01-01 10:00' file.txt
+```
