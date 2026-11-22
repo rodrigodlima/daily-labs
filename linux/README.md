@@ -139,3 +139,9 @@ lscpu && lsblk && free -h
 ```bash
 touch -d '2026-01-01 10:00' file.txt
 ```
+
+## List systemd timers
+
+```bash
+systemctl list-timers --all
+```
