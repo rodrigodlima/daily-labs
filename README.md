@@ -5,7 +5,7 @@ Daily study notes, snippets and small experiments across the tools I use day to 
 
 | Topic | Notes |
 |---|---|
-| [Linux](linux/README.md) | 22 |
+| [Linux](linux/README.md) | 24 |
 | [Git](git/README.md) | 21 |
 | [Docker](docker/README.md) | 21 |
 | [Kubernetes](kubernetes/README.md) | 24 |
