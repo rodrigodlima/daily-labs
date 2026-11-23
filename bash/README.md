@@ -140,3 +140,9 @@ IFS=',' read -ra parts <<< "a,b,c"
 red=$'\e[31m'; reset=$'\e[0m'
 echo "${red}error${reset}"
 ```
+
+## Shellcheck your scripts
+
+```bash
+shellcheck -x scripts/*.sh
+```
