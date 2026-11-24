@@ -127,3 +127,9 @@ aws s3 rb s3://<bucket> --force
 ```bash
 aws ec2 describe-security-group-rules --filters Name=group-id,Values=sg-0123
 ```
+
+## Use a named profile
+
+```bash
+export AWS_PROFILE=lab && aws sts get-caller-identity
+```
