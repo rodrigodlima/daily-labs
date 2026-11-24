@@ -61,3 +61,7 @@ Most outages come from changes: progressive rollouts, feature flags and fast rol
 ## Error budget policy
 
 When the budget is exhausted, freeze risky launches and prioritize reliability work until it recovers.
+
+## Circuit breakers
+
+Stop calling a failing dependency for a cool-down period and fail fast instead of piling up timeouts.
