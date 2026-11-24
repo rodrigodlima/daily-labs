@@ -124,3 +124,13 @@ ansible-playbook site.yml -vvv
 - hosts: web
   serial: 2
 ```
+
+## Blocks with rescue
+
+```yaml
+- block:
+    - ansible.builtin.command: /opt/deploy.sh
+  rescue:
+    - ansible.builtin.debug:
+        msg: deploy failed, rolling back
+```
