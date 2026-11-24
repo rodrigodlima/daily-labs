@@ -155,3 +155,9 @@ variable "env" {
   }
 }
 ```
+
+## Replace a resource
+
+```hcl
+terraform apply -replace=aws_instance.web
+```
