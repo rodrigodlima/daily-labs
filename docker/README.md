@@ -138,3 +138,9 @@ docker run --rm -it --entrypoint sh app:1.0
 ```dockerfile
 LABEL org.opencontainers.image.source="https://github.com/<user>/<repo>"
 ```
+
+## Prune build cache
+
+```bash
+docker builder prune --keep-storage 10GB
+```
