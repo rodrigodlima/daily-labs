@@ -135,3 +135,9 @@ String msg = "user %s has %d items".formatted(name, count);
 ```bash
 ./gradlew dependencies --configuration runtimeClasspath
 ```
+
+## Thread dump
+
+```bash
+jcmd <pid> Thread.print > threads.txt
+```
