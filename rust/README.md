@@ -137,3 +137,12 @@ fn main() -> anyhow::Result<()> {
     Ok(())
 }
 ```
+
+## Struct impl block
+
+```rust
+struct Counter { n: u32 }
+impl Counter {
+    fn inc(&mut self) { self.n += 1; }
+}
+```
