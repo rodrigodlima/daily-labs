@@ -133,3 +133,9 @@ git checkout -b rescue <sha>
 ```bash
 git log --oneline HEAD..origin/main
 ```
+
+## Pull with rebase by default
+
+```bash
+git config --global pull.rebase true
+```
